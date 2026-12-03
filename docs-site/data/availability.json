@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:51:41.861Z",
+  "generatedAt": "2026-12-03T16:27:13.340Z",
   "products": [
     {
       "product": "exhibition",
@@ -13,35 +13,12 @@
         {
           "date": "2026-12-02",
           "dow": 3,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-03",
           "dow": 4,
-          "state": "SOLD_OUT",
-          "slots": [
-            {
-              "time": "10:00",
-              "available": false
-            },
-            {
-              "time": "11:00",
-              "available": false
-            },
-            {
-              "time": "13:30",
-              "available": false
-            },
-            {
-              "time": "14:30",
-              "available": false
-            },
-            {
-              "time": "15:30",
-              "available": false
-            }
-          ]
+          "state": "PAST"
         },
         {
           "date": "2026-12-04",
