@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-05T21:50:31.629Z",
+  "generatedAt": "2026-12-11T04:44:32.301Z",
   "products": [
     {
       "product": "exhibition",
       "month": "2026-12",
+      "months": [
+        "2026-12",
+        "2027-01"
+      ],
       "days": [
         {
           "date": "2026-12-01",
@@ -33,53 +37,27 @@
         {
           "date": "2026-12-06",
           "dow": 0,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-07",
           "dow": 1,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-08",
           "dow": 2,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-09",
           "dow": 3,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-10",
           "dow": 4,
-          "state": "SOLD_OUT",
-          "slots": [
-            {
-              "time": "10:00",
-              "available": false
-            },
-            {
-              "time": "11:00",
-              "available": false
-            },
-            {
-              "time": "13:30",
-              "available": false
-            },
-            {
-              "time": "14:30",
-              "available": false
-            },
-            {
-              "time": "15:30",
-              "available": false
-            }
-          ]
+          "state": "PAST"
         },
         {
           "date": "2026-12-11",
@@ -87,18 +65,6 @@
           "state": "SOLD_OUT",
           "slots": [
             {
-              "time": "10:00",
-              "available": false
-            },
-            {
-              "time": "11:00",
-              "available": false
-            },
-            {
-              "time": "13:30",
-              "available": false
-            },
-            {
               "time": "14:30",
               "available": false
             },
@@ -106,7 +72,8 @@
               "time": "15:30",
               "available": false
             }
-          ]
+          ],
+          "opensAt": "2026-12-01T14:00:00"
         },
         {
           "date": "2026-12-12",
@@ -133,7 +100,8 @@
               "time": "15:30",
               "available": false
             }
-          ]
+          ],
+          "opensAt": "2026-12-01T14:00:00"
         },
         {
           "date": "2026-12-13",
@@ -248,8 +216,195 @@
           "dow": 4,
           "state": "NOT_OPEN",
           "opensAt": null
+        },
+        {
+          "date": "2027-01-01",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-02",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-03",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-04",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-05",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-06",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-07",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-08",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-09",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-10",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-11",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-12",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-13",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-14",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-15",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-16",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-17",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-18",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-19",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-20",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-21",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-22",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-23",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-24",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-25",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-26",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-27",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-28",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-29",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-30",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-01-31",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
         }
-      ]
+      ],
+      "nextOpenGuess": "2026-12-15T14:00:00"
     }
   ]
 }
