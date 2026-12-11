@@ -21,6 +21,10 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+          # setup-node v5는 package.json의 packageManager(pnpm)를 보고 캐시를 자동으로
+          # 켜는데, 그 시점엔 corepack이 아직 켜지지 않아 pnpm을 못 찾고 실패한다
+          # (2026-12-08부터 감시가 매번 6~13초 만에 실패한 원인). 설치가 몇 초라 캐시는 끈다.
+          package-manager-cache: false
 
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
