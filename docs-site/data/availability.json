@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:24:32.017Z",
+  "generatedAt": "2026-12-16T19:52:38.308Z",
   "products": [
     {
       "product": "exhibition",
@@ -87,17 +87,16 @@
         {
           "date": "2026-12-16",
           "dow": 3,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-17",
           "dow": 4,
-          "state": "SOLD_OUT",
+          "state": "AVAILABLE",
           "slots": [
             {
               "time": "10:00",
-              "available": false
+              "available": true
             },
             {
               "time": "11:00",
