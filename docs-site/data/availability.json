@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:26:03.131Z",
+  "generatedAt": "2026-12-30T20:40:10.993Z",
   "products": [
     {
       "product": "exhibition",
@@ -157,8 +157,7 @@
         {
           "date": "2026-12-30",
           "dow": 3,
-          "state": "NOT_OPEN",
-          "opensAt": null
+          "state": "PAST"
         },
         {
           "date": "2026-12-31",
