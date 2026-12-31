@@ -1,170 +1,14 @@
 {
-  "generatedAt": "2026-12-31T12:08:05.315Z",
+  "generatedAt": "2026-12-31T20:52:09.661Z",
   "products": [
     {
       "product": "exhibition",
-      "month": "2026-12",
+      "month": "2027-01",
       "months": [
-        "2026-12",
-        "2027-01"
+        "2027-01",
+        "2027-02"
       ],
       "days": [
-        {
-          "date": "2026-12-01",
-          "dow": 2,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-02",
-          "dow": 3,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-03",
-          "dow": 4,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-04",
-          "dow": 5,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-05",
-          "dow": 6,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-06",
-          "dow": 0,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-07",
-          "dow": 1,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-08",
-          "dow": 2,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-09",
-          "dow": 3,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-10",
-          "dow": 4,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-11",
-          "dow": 5,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-12",
-          "dow": 6,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-13",
-          "dow": 0,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-14",
-          "dow": 1,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-15",
-          "dow": 2,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-16",
-          "dow": 3,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-17",
-          "dow": 4,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-18",
-          "dow": 5,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-19",
-          "dow": 6,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-20",
-          "dow": 0,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-21",
-          "dow": 1,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-22",
-          "dow": 2,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-23",
-          "dow": 3,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-24",
-          "dow": 4,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-25",
-          "dow": 5,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-26",
-          "dow": 6,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-27",
-          "dow": 0,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-28",
-          "dow": 1,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-29",
-          "dow": 2,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-30",
-          "dow": 3,
-          "state": "PAST"
-        },
-        {
-          "date": "2026-12-31",
-          "dow": 4,
-          "state": "PAST",
-          "opensAt": "2026-12-29T14:00:00"
-        },
         {
           "date": "2027-01-01",
           "dow": 5,
@@ -435,6 +279,174 @@
         },
         {
           "date": "2027-01-31",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-01",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-02",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-03",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-04",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-05",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-06",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-07",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-08",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-09",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-10",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-11",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-12",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-13",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-14",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-15",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-16",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-17",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-18",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-19",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-20",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-21",
+          "dow": 0,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-22",
+          "dow": 1,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-23",
+          "dow": 2,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-24",
+          "dow": 3,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-25",
+          "dow": 4,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-26",
+          "dow": 5,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-27",
+          "dow": 6,
+          "state": "NOT_OPEN",
+          "opensAt": null
+        },
+        {
+          "date": "2027-02-28",
           "dow": 0,
           "state": "NOT_OPEN",
           "opensAt": null
